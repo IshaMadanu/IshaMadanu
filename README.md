@@ -49,7 +49,7 @@ Signal-processing and machine learning pipeline for a low-cost spectrometer.
 - OpenCV, NumPy, and SciPy for spectral measurements; Random Forest models for element identification
 - Tech: Python, OpenCV, NumPy, SciPy, Scikit-learn
 
-### Launch: Job Search and Recruitment Platform
+### [Launch: Job Search and Recruitment Platform](https://github.com/IshaMadanu/launch-cs2340-team3)
 Django job platform with profile management, postings, skill-based recommendations, and applicant tracking.
 - Tech: Python, Django
 
